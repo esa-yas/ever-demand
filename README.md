@@ -67,6 +67,8 @@ For quick overview of each project in the Platform (Server, Admin, Shops, etc), 
 
 ## Getting Started
 
+We follow [Gitflow Workflow](https://nvie.com/posts/a-successful-git-branching-model) so the [`develop` branch](https://github.com/esa-yas/ever-demand/tree/develop) may be in an unstable or even broken state during development. Please use [releases](https://github.com/esa-yas/ever-demand/releases) or [`master` branch](https://github.com/esa-yas/ever-demand/tree/master) instead of the `develop` branch in order to get more stable code.
+
 ### Clone Repo
 
 Clone the Ever Platform Git repo:
