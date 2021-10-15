@@ -6,7 +6,7 @@
 	"homepage": "https://ever.co",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/esa-yas/ever-demand.git"
+		"url": "https://github.com/esa-yas/ever-demand.git"
 	},
 	"bugs": {
 		"url": "https://github.com/esa-yas/ever-demand/issues"
@@ -136,7 +136,7 @@
 		"ngx-moment": "^3.4.0",
 		"ngx-translate-multi-http-loader": "^3.0.0",
 		"ngx-useful-swiper": "9.0.3",
-		"node-sass": "^4.12.0",
+		"node-sass": "^4.14.1",
 		"normalize.css": "^8.0.1",
 		"pace-js": "1.0.2",
 		"pm2": "^4.2.1",
