@@ -7,8 +7,8 @@
 
 ## 💡 What's New
 
-We released [Ever Gauzy Teams](https://github.com/esa-yas/ever-demand-gauzy-teams) - an Open Work and Project Management Platform.  
-Please check <https://github.com/esa-yas/ever-demand-gauzy-teams> and make it ⭐ on GitHub!  
+We released [Ever Teams](https://github.com/esa-yas/ever-demand-teams) - an Open Work and Project Management Platform.  
+Please check <https://github.com/esa-yas/ever-demand-teams> and make it ⭐ on GitHub!  
 It's built with a React / ReactNative stack and connects to headless [Ever Gauzy Platform](https://github.com/esa-yas/ever-demand-gauzy) APIs.
 
 ## 🌟 What is it
